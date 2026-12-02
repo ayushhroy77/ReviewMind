@@ -1,0 +1,6 @@
+{
+  "name": "ReviewMind Ingestion Engine",
+  "description": "Validate review CSV datasets and benchmark four prompt classification strategies side by side with strict JSON output.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
