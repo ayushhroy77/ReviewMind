@@ -11,7 +11,7 @@ import type {
 } from '../shared/types.ts';
 import { getGeminiClient } from './gemini.ts';
 
-const MODEL_NAME = 'gemini-4-hydrogen';
+const MODEL_NAME = 'gemini-3.5-flash-lite';
 
 const DESCRIPTION_SCHEMA = {
   type: Type.OBJECT,
